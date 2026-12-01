@@ -1,2 +1,0 @@
-# practicallifeguide
-Practical Life Guide
